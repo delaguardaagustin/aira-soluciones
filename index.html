@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AIRA Soluciones · Aires acondicionados y termos eléctricos con despacho en la RM</title>
+<meta name="description" content="Aires acondicionados Midea, Samsung, LG, TCL y Hisense, termos eléctricos Midea desde $109.990 y calefont. Entrega inmediata, despacho en toda la Región Metropolitana, factura e instalación certificada opcional.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a2a5e">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#0a2a5e; --azul2:#163f8a; --real:#1f5fd1; --hielo:#eaf3ff; --hielo2:#d7e8ff; --oro:#f2b632; --oro2:#ffd36b;
+  --fondo:#f7f9fc; --blanco:#fff; --tinta:#0f1b2d; --suave:#56627a; --linea:#e1e7f0;
+  --t:'Sora','Segoe UI',system-ui,sans-serif; --f:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:16px; --sombra:0 1px 2px rgba(10,42,94,.06),0 18px 40px -20px rgba(10,42,94,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:var(--f);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.envol{width:min(1180px,100% - 2*max(20px,env(safe-area-inset-left,0px)));margin-inline:auto}
+h1,h2,h3{font-family:var(--t);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+h3{font-size:1.15rem}
+p{margin:0}
+.eti{display:inline-flex;align-items:center;gap:8px;font-family:var(--t);font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--real)}
+.eti::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--oro)}
+.sec{padding-block:clamp(64px,8vw,104px)}
+.cab-sec{display:grid;gap:14px;max-width:680px;margin-bottom:clamp(30px,4vw,48px)}
+.cab-sec p{color:var(--suave);font-size:1.08rem}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-family:var(--t);font-weight:700;font-size:.98rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background-color .2s,border-color .2s,box-shadow .2s}
+.bt:hover{transform:translateY(-2px)}
+.bt:active{transform:none}
+.bt svg{width:20px;height:20px;flex:none}
+.bt-oro{background:var(--oro);color:var(--azul);box-shadow:0 10px 24px -12px rgba(242,182,50,.9)}
+.bt-oro:hover{background:var(--oro2)}
+.bt-azul{background:var(--azul);color:#fff}
+.bt-azul:hover{background:var(--azul2)}
+.bt-linea{border-color:rgba(255,255,255,.45);color:#fff}
+.bt-linea:hover{border-color:#fff}
+
+/* cabecera */
+.cab{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linea);padding-top:env(safe-area-inset-top,0px)}
+.cab .envol{display:flex;align-items:center;gap:24px;min-height:72px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.marca img{width:46px;height:46px;border-radius:12px;object-fit:cover}
+.marca b{font-family:var(--t);font-weight:800;font-size:1.1rem;color:var(--azul);letter-spacing:-.01em;line-height:1.1;display:block}
+.marca small{display:block;font-size:.76rem;color:var(--suave)}
+.nav{display:flex;gap:24px}
+.nav a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--suave)}
+.nav a:hover{color:var(--azul)}
+.cab .bt{min-height:44px;padding:0 18px;font-size:.9rem}
+@media (max-width:900px){.nav{display:none}}
+@media (max-width:420px){.marca small{display:none}.cab .bt{padding:0 14px}}
+
+/* portada */
+.portada{background:radial-gradient(1200px 500px at 85% -10%,#2a66d6 0%,transparent 60%),linear-gradient(160deg,var(--azul) 0%,#0d3577 60%,#0a2a5e 100%);color:#fff;overflow:hidden}
+.portada-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(48px,7vw,96px)}
+.portada .chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:600}
+.portada .chip i{width:8px;height:8px;border-radius:50%;background:#3ee08a;box-shadow:0 0 0 4px rgba(62,224,138,.2)}
+.portada h1{font-size:clamp(2.4rem,5.4vw,4.2rem);margin-top:20px}
+.portada h1 span{color:var(--oro)}
+.portada .lead{color:#d6e4ff;font-size:clamp(1.05rem,1.5vw,1.18rem);max-width:48ch;margin-top:18px}
+.portada .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.marcas{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.marcas span{font-family:var(--t);font-weight:700;font-size:.85rem;letter-spacing:.02em;padding:8px 14px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.foto-portada{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);aspect-ratio:544/354;max-width:100%}
+.foto-portada img{width:100%;height:100%;object-fit:cover}
+.flota{position:absolute;left:16px;bottom:16px;background:#fff;color:var(--tinta);border-radius:14px;padding:12px 16px;display:flex;gap:12px;align-items:center;box-shadow:var(--sombra)}
+.flota b{font-family:var(--t);font-size:1.25rem;color:var(--azul);display:block;line-height:1.1}
+.flota span{font-size:.82rem;color:var(--suave)}
+.flota i{width:40px;height:40px;border-radius:10px;background:var(--hielo);display:grid;place-items:center;color:var(--real)}
+.flota i svg{width:22px;height:22px}
+@media (max-width:900px){.portada-grid{grid-template-columns:1fr}}
+
+/* beneficios */
+.benef{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-36px;position:relative;z-index:2}
+.b{background:#fff;border-radius:var(--r);padding:20px;box-shadow:var(--sombra);display:flex;gap:12px;align-items:flex-start}
+.b i{width:42px;height:42px;border-radius:12px;background:var(--hielo);color:var(--real);display:grid;place-items:center;flex:none}
+.b i svg{width:22px;height:22px}
+.b strong{display:block;font-family:var(--t);font-size:.98rem;line-height:1.25}
+.b span{font-size:.88rem;color:var(--suave)}
+@media (max-width:960px){.benef{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.benef{grid-template-columns:1fr}}
+
+/* calculadora */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;background:#fff;border-radius:24px;padding:clamp(24px,4vw,48px);box-shadow:var(--sombra)}
+.calc label{display:block;font-weight:600;margin-bottom:10px}
+.calc input[type=range]{width:100%;accent-color:var(--real);height:28px}
+.m2{font-family:var(--t);font-weight:800;font-size:3rem;color:var(--azul);line-height:1}
+.m2 small{font-size:1rem;color:var(--suave);font-weight:600}
+.resultado{background:var(--hielo);border-radius:18px;padding:24px;display:grid;gap:10px}
+.resultado .btu{font-family:var(--t);font-weight:800;font-size:clamp(2.2rem,5vw,3.2rem);color:var(--real);line-height:1}
+.resultado p{color:var(--suave);font-size:.95rem}
+.nota{font-size:.82rem;color:var(--suave);margin-top:10px}
+@media (max-width:860px){.calc{grid-template-columns:1fr}}
+
+/* catálogo */
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.filtros button{font:600 .92rem var(--f);padding:10px 18px;min-height:44px;border-radius:999px;border:1.5px solid var(--linea);background:#fff;color:var(--tinta);cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.filtros button[aria-pressed="true"]{background:var(--azul);border-color:var(--azul);color:#fff}
+.grilla{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.prod{background:#fff;border:1px solid var(--linea);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:14px;transition:box-shadow .25s,transform .25s}
+.prod:hover{box-shadow:var(--sombra);transform:translateY(-3px)}
+.prod[hidden]{display:none}
+.prod-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.prod-cab small{display:block;font-family:var(--t);font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--real)}
+.prod h3{margin-top:2px}
+.tipo{font-size:.78rem;font-weight:600;color:var(--suave);background:var(--fondo);border:1px solid var(--linea);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.btus{display:flex;flex-wrap:wrap;gap:6px}
+.btus button{font:600 .85rem var(--f);min-height:40px;padding:6px 12px;border-radius:10px;border:1.5px solid var(--linea);background:#fff;cursor:pointer;color:var(--tinta)}
+.btus button[aria-pressed="true"]{border-color:var(--real);background:var(--hielo);color:var(--real)}
+.btus button.sug{box-shadow:0 0 0 3px rgba(242,182,50,.55)}
+.precio{font-family:var(--t);font-weight:800;font-size:1.9rem;color:var(--azul);line-height:1}
+.precio small{display:block;font-family:var(--f);font-weight:500;font-size:.8rem;color:var(--suave);margin-top:6px}
+.prod .bt{margin-top:auto;min-height:48px;width:100%}
+.aviso-precios{margin-top:22px;font-size:.88rem;color:var(--suave)}
+@media (max-width:960px){.grilla{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.grilla{grid-template-columns:1fr}}
+
+/* termos */
+.termos{background:linear-gradient(180deg,#fff,var(--hielo));}
+.termos-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
+.termo-foto{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end}
+.termo-foto img{border-radius:18px;box-shadow:var(--sombra);background:#fff}
+.termo-foto img:first-child{padding:18px}
+.tabla{width:100%;border-collapse:separate;border-spacing:0 8px;margin-top:8px}
+.tabla td{background:#fff;padding:14px 18px}
+.tabla td:first-child{border-radius:12px 0 0 12px;font-family:var(--t);font-weight:700;color:var(--azul)}
+.tabla td:nth-child(2){font-family:var(--t);font-weight:800;font-size:1.15rem}
+.tabla td:last-child{border-radius:0 12px 12px 0;text-align:right}
+.tabla a{font-weight:700;color:var(--real);text-decoration:none;white-space:nowrap}
+.tabla a:hover{text-decoration:underline}
+.tabla small{display:block;color:var(--suave);font-family:var(--f);font-weight:400;font-size:.8rem}
+@media (max-width:860px){.termos-grid{grid-template-columns:1fr}}
+@media (max-width:420px){.tabla td{padding:12px}.tabla td:last-child a span{display:none}}
+
+/* instalación */
+.inst{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.lista{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.lista li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--linea);border-radius:14px;padding:16px 18px}
+.lista li i{width:34px;height:34px;border-radius:50%;background:var(--oro);color:var(--azul);display:grid;place-items:center;flex:none;font-style:normal;font-weight:800;font-family:var(--t)}
+.lista b{display:block}
+.lista span{color:var(--suave);font-size:.95rem}
+.inst img{border-radius:22px;box-shadow:var(--sombra);max-height:620px;object-fit:cover;width:100%}
+@media (max-width:860px){.inst{grid-template-columns:1fr}}
+
+/* despachos */
+.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.galeria figure{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:3/4;background:var(--linea)}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.galeria figure:hover img{transform:scale(1.03)}
+@media (max-width:700px){.galeria{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.galeria::-webkit-scrollbar{display:none}.galeria figure{scroll-snap-align:start}}
+
+/* pasos */
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:p}
+.paso{background:#fff;border-radius:var(--r);padding:26px;border:1px solid var(--linea);counter-increment:p}
+.paso::before{content:counter(p);display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--azul);color:#fff;font-family:var(--t);font-weight:800;margin-bottom:14px}
+.paso p{color:var(--suave);margin-top:6px}
+@media (max-width:760px){.pasos{grid-template-columns:1fr}}
+
+/* preguntas */
+.faq{display:grid;gap:10px;max-width:860px}
+.faq details{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:0 20px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;font-family:var(--t);font-weight:700;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--real);font-size:1.4rem;line-height:1;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding-bottom:18px;color:var(--suave)}
+
+/* cierre */
+.cierre{background:linear-gradient(135deg,var(--azul),#123f8f);color:#fff;border-radius:28px;padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:28px;align-items:center}
+.cierre p{color:#d6e4ff;margin-top:12px}
+.cierre .ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:760px){.cierre{grid-template-columns:1fr}}
+
+.pie{padding-block:40px calc(100px + env(safe-area-inset-bottom,0px));color:var(--suave);font-size:.92rem;text-align:center}
+.pie b{color:var(--azul);font-family:var(--t)}
+
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;display:inline-flex;align-items:center;gap:10px;background:#1faa53;color:#fff;text-decoration:none;font-family:var(--t);font-weight:700;font-size:.95rem;padding:14px 20px 14px 16px;border-radius:999px;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:transform .2s}
+.fab:hover{transform:translateY(-2px)}
+.fab svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round}
+@media (max-width:600px){.fab{padding:14px}.fab span{display:none}}
+</style>
+</head>
+<body>
+
+<header class="cab">
+  <div class="envol">
+    <a class="marca" href="#inicio" aria-label="AIRA Soluciones, inicio"><img src="assets/logo.jpg" width="127" height="117" alt=""><span><b>AIRA Soluciones</b><small>Tu hogar, nuestra solución</small></span></a>
+    <nav class="nav" aria-label="Secciones"><a href="#calculadora">¿Qué capacidad?</a><a href="#catalogo">Aires</a><a href="#termos">Termos</a><a href="#instalacion">Instalación</a><a href="#preguntas">Preguntas</a></nav>
+    <a class="bt bt-azul" data-wa="Quiero cotizar un equipo." href="https://wa.me/56965311007">Cotizar</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="portada">
+  <div class="envol portada-grid">
+    <div>
+      <span class="chip"><i></i>Entrega inmediata · Despacho en toda la RM</span>
+      <h1>Aires acondicionados y termos eléctricos <span>para todo el año</span></h1>
+      <p class="lead">Equipos nuevos de las mejores marcas, con factura y la opción de instalación certificada. Cuéntenos qué necesita y le ayudamos a elegir el equipo ideal para su espacio.</p>
+      <div class="ctas">
+        <a class="bt bt-oro" href="#catalogo">Ver catálogo y precios</a>
+        <a class="bt bt-linea" data-wa="Quiero cotizar un aire acondicionado." href="https://wa.me/56965311007"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.4z"/></svg>Cotizar por WhatsApp</a>
+      </div>
+      <div class="marcas" aria-label="Marcas disponibles"><span>Midea</span><span>Samsung</span><span>LG</span><span>TCL</span><span>Hisense</span></div>
+    </div>
+    <div class="foto-portada">
+      <img src="assets/hero.jpg" width="544" height="354" alt="Aire acondicionado Midea instalado en un living">
+      <div class="flota"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11"/></svg></i><div><b>Desde $197.308</b><span>Aire portátil Midea 9.000 BTU</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="envol benef">
+  <div class="b"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></i><div><strong>Despacho a domicilio</strong><span>Toda la RM y alrededores</span></div></div>
+  <div class="b"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg></i><div><strong>Entrega inmediata</strong><span>Equipos nuevos en stock</span></div></div>
+  <div class="b"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></i><div><strong>Instalación certificada</strong><span>Opcional, con garantía de funcionamiento</span></div></div>
+  <div class="b"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></i><div><strong>Factura y tarjetas</strong><span>Visa y Mastercard</span></div></div>
+</div>
+
+<section class="sec" id="calculadora">
+  <div class="envol">
+    <div class="calc">
+      <div>
+        <span class="eti">¿Qué capacidad necesito?</span>
+        <h2 style="margin-top:14px">Calcule los BTU para su espacio</h2>
+        <p style="color:var(--suave);margin-top:12px">Mueva la barra según los metros cuadrados de la habitación. Le marcamos en el catálogo los equipos que le sirven.</p>
+        <div style="margin-top:26px">
+          <label for="m2">Metros cuadrados de la habitación</label>
+          <div class="m2"><span id="m2v">18</span> <small>m²</small></div>
+          <input type="range" id="m2" min="8" max="60" step="1" value="18">
+        </div>
+      </div>
+      <div class="resultado" aria-live="polite">
+        <span class="eti">Le recomendamos</span>
+        <div class="btu"><span id="btuv">12.000</span> BTU</div>
+        <p id="btutxt">Ideal para dormitorios grandes o livings pequeños.</p>
+        <a class="bt bt-azul" href="#catalogo" id="verEquipos">Ver equipos de esta capacidad</a>
+        <p class="nota">Cálculo referencial. Ventanas grandes, mucho sol o techos altos pueden requerir más capacidad: confírmelo al cotizar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="catalogo" style="padding-top:0">
+  <div class="envol">
+    <div class="cab-sec"><span class="eti">Catálogo 2026</span><h2>Aires acondicionados por marca</h2><p>Elija la capacidad y toque «Cotizar»: se abre WhatsApp con el equipo ya escrito.</p></div>
+    <div class="filtros" role="group" aria-label="Filtrar por marca">
+      <button type="button" data-f="todas" aria-pressed="true">Todas</button>
+      <button type="button" data-f="Midea" aria-pressed="false">Midea</button>
+      <button type="button" data-f="Samsung" aria-pressed="false">Samsung</button>
+      <button type="button" data-f="LG" aria-pressed="false">LG</button>
+      <button type="button" data-f="TCL" aria-pressed="false">TCL</button>
+      <button type="button" data-f="Hisense" aria-pressed="false">Hisense</button>
+      <button type="button" data-f="portatil" aria-pressed="false">Portátiles</button>
+    </div>
+    <div class="grilla" id="grilla"></div>
+    <p class="aviso-precios">Precios del catálogo 2026 publicado por AIRA Soluciones, sujetos a stock. Confírmelos al cotizar.</p>
+  </div>
+</section>
+
+<section class="sec termos" id="termos">
+  <div class="envol termos-grid">
+    <div class="termo-foto">
+      <img src="assets/termo.jpg" width="198" height="428" alt="Termo eléctrico Midea" loading="lazy">
+      <img src="assets/despacho-termo.jpg" width="580" height="726" alt="Caja de termo eléctrico Midea Lume de 50 litros lista para despacho" loading="lazy">
+    </div>
+    <div>
+      <span class="eti">Termos eléctricos Midea</span>
+      <h2 style="margin-top:14px">Agua caliente desde $109.990</h2>
+      <p style="color:var(--suave);margin-top:12px">Capacidades de 30 a 150 litros, con entrega inmediata y despacho en toda la Región Metropolitana.</p>
+      <table class="tabla" aria-label="Precios de termos eléctricos">
+        <tbody id="termosT"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="instalacion">
+  <div class="envol inst">
+    <div>
+      <span class="eti">Instalación y mantención</span>
+      <h2 style="margin-top:14px">Compre solo el equipo o agréguele la instalación</h2>
+      <ul class="lista">
+        <li><i>✓</i><div><b>Instalación certificada</b><span>Opcional, para aires acondicionados y calefont.</span></div></li>
+        <li><i>✓</i><div><b>Garantía de funcionamiento</b><span>Trabajamos con equipos de calidad y respuesta rápida.</span></div></li>
+        <li><i>✓</i><div><b>Mantención profesional</b><span>Para que su equipo rinda bien año tras año.</span></div></li>
+        <li><i>✓</i><div><b>Calefont</b><span>También vendemos calefont: consúltenos por el modelo que necesita.</span></div></li>
+      </ul>
+      <a class="bt bt-azul" style="margin-top:24px" data-wa="Quiero cotizar la instalación de un equipo." href="https://wa.me/56965311007">Cotizar instalación</a>
+    </div>
+    <img src="assets/afiche-instalacion.jpg" width="554" height="726" alt="Afiche de AIRA Soluciones: venta de aires acondicionados y calefont con instalación y mantención" loading="lazy">
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="envol">
+    <div class="cab-sec"><span class="eti">Despachos</span><h2>Equipos nuevos, listos para llegar a su casa</h2></div>
+    <div class="galeria">
+      <figure><img src="assets/despacho-midea.jpg" width="564" height="726" alt="Cajas de aire acondicionado Midea Ecomaster de 12.000 BTU listas para despacho" loading="lazy"></figure>
+      <figure><img src="assets/despacho-tcl.jpg" width="544" height="726" alt="Caja de aire acondicionado TCL BreezeIN de 12.000 BTU con WiFi" loading="lazy"></figure>
+      <figure><img src="assets/despacho-termo.jpg" width="580" height="726" alt="Termo eléctrico Midea Lume de 50 litros" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="envol">
+    <div class="cab-sec"><span class="eti">Cómo comprar</span><h2>Simple y rápido</h2></div>
+    <div class="pasos">
+      <div class="paso"><h3>Elija su equipo</h3><p>Use la calculadora o díganos los metros de su espacio.</p></div>
+      <div class="paso"><h3>Cotice por WhatsApp</h3><p>Le confirmamos stock, precio y si quiere instalación.</p></div>
+      <div class="paso"><h3>Lo recibe en su casa</h3><p>Despachamos en toda la Región Metropolitana y alrededores.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="preguntas" style="padding-top:0">
+  <div class="envol">
+    <div class="cab-sec"><span class="eti">Preguntas frecuentes</span><h2>Lo que más nos preguntan</h2></div>
+    <div class="faq">
+      <details><summary>¿Hacen despacho a domicilio?</summary><p>Sí, en toda la Región Metropolitana y alrededores. Escríbanos su comuna y le cotizamos el despacho.</p></details>
+      <details><summary>¿Los equipos son nuevos?</summary><p>Sí, todos los equipos son nuevos y están disponibles para entrega inmediata.</p></details>
+      <details><summary>¿Entregan factura?</summary><p>Sí, hacemos factura.</p></details>
+      <details><summary>¿Instalan el equipo?</summary><p>La instalación es opcional: puede comprar solo el equipo o agregarle instalación certificada.</p></details>
+      <details><summary>¿Cómo puedo pagar?</summary><p>Aceptamos tarjetas Visa y Mastercard. Le confirmamos las formas de pago al cotizar.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="envol">
+    <div class="cierre">
+      <div><h2>¿No sabe qué equipo elegir?</h2><p>Escríbanos la marca o la capacidad que busca y le ayudamos a elegir el equipo ideal para su espacio y presupuesto.</p></div>
+      <div class="ctas"><a class="bt bt-oro" data-wa="No sé qué equipo elegir, ¿me pueden ayudar?" href="https://wa.me/56965311007">Escribir por WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie"><b>AIRA Soluciones</b> · Aires acondicionados, termos eléctricos y calefont · Región Metropolitana · <a href="https://www.instagram.com/airasoluciones/" target="_blank" rel="noopener">Instagram</a><br>© <span id="y">2026</span> AIRA Soluciones</footer>
+
+<a class="fab" data-wa="Quiero cotizar un equipo." href="https://wa.me/56965311007"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.4z"/><path d="M9 8.6c.2 2.9 2.6 5.4 5.6 5.8l1-1.1 1.9.8-.4 1.8c-4.6.4-8.8-3.6-8.5-8.3l1.8-.4.8 1.9z"/></svg><span>Cotizar por WhatsApp</span></a>
+
+<script>
+(function(){
+var D=document,WA='56965311007',BASE='Hola, vi su página web y ';
+function wa(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(BASE+t)}
+function lc(t){return t.charAt(0).toLowerCase()+t.slice(1)}
+function pesos(n){return '$'+n.toLocaleString('es-CL')}
+[].forEach.call(D.querySelectorAll('a[data-wa]'),function(a){a.href=wa(lc(a.getAttribute('data-wa')));a.target='_blank';a.rel='noopener'});
+/* catálogo 2026 publicado por AIRA en su Instagram */
+var C=[
+ {m:'Midea',l:'Xtra',t:'Split',p:{9000:253226,12000:293740,18000:425550}},
+ {m:'Midea',l:'Comfee',t:'Split',p:{9000:259188,18000:362718,24000:497188}},
+ {m:'Midea',l:'Airvolution',t:'Split',p:{9000:284630,12000:312530,18000:422300}},
+ {m:'Midea',l:'Ecomaster',t:'Split',p:{9000:309230,12000:349628,18000:455538,24000:574122}},
+ {m:'Samsung',l:'Sin WiFi',t:'Split',p:{9000:312726,18000:449576,24000:541218}},
+ {m:'Samsung',l:'WindFree',t:'Split',p:{9000:464990,12000:479326,18000:618568}},
+ {m:'Samsung',l:'WindFree Black',t:'Split',p:{12000:650591,18000:733998,24000:885021}},
+ {m:'LG',l:'Pro sin WiFi',t:'Split',p:{9000:295800,18000:494808}},
+ {m:'TCL',l:'BreezeIN',t:'Split',p:{12000:317498,18000:413888,24000:507898}},
+ {m:'Hisense',l:'Hi Vida',t:'Split',p:{9000:282988,12000:306788,18000:441258,22000:521140}},
+ {m:'Midea',l:'Portátil',t:'Portátil',p:{9000:197308,12000:296078},n:{9000:'solo frío'}},
+ {m:'Hisense',l:'Portátil',t:'Portátil',p:{12000:301921}}
+];
+var G=D.getElementById('grilla'),sugerido=12000,filtro='todas';
+function btuTxt(b){return (b/1000).toLocaleString('es-CL',{minimumFractionDigits:3}).replace(',','.')}
+function fmtBtu(b){return b.toLocaleString('es-CL')}
+C.forEach(function(e,idx){
+  var ks=Object.keys(e.p).map(Number).sort(function(a,b){return a-b});
+  var art=D.createElement('article');art.className='prod';art.dataset.m=e.m;art.dataset.t=e.t;
+  art.innerHTML='<div class="prod-cab"><div><small>'+e.m+'</small><h3>'+e.m+' '+e.l+'</h3></div><span class="tipo">'+e.t+'</span></div>'+
+   '<div class="btus" role="group" aria-label="Capacidad">'+ks.map(function(k){return '<button type="button" data-b="'+k+'" aria-pressed="false">'+fmtBtu(k)+' BTU</button>'}).join('')+'</div>'+
+   '<div class="precio"><span></span><small></small></div><a class="bt bt-oro" href="#" target="_blank" rel="noopener">Cotizar este equipo</a>';
+  G.appendChild(art);
+  var sel=ks[0];
+  function pintar(){var pr=e.p[sel];art.querySelector('.precio span').textContent=pesos(pr);
+    art.querySelector('.precio small').textContent=fmtBtu(sel)+' BTU'+(e.n&&e.n[sel]?' · '+e.n[sel]:'')+' · precio catálogo 2026';
+    [].forEach.call(art.querySelectorAll('.btus button'),function(b){var k=+b.dataset.b;b.setAttribute('aria-pressed',k===sel?'true':'false');b.classList.toggle('sug',k===sugerido)});
+    art.querySelector('a.bt').href=wa('quiero cotizar el aire acondicionado '+e.m+' '+e.l+' de '+fmtBtu(sel)+' BTU ('+pesos(pr)+').')}
+  [].forEach.call(art.querySelectorAll('.btus button'),function(b){b.addEventListener('click',function(){sel=+b.dataset.b;pintar()})});
+  art._elegir=function(btu){if(e.p[btu]){sel=btu}pintar()};
+  art._elegir(sugerido);
+});
+function aplicarFiltro(){[].forEach.call(G.children,function(a){a.hidden=!(filtro==='todas'||(filtro==='portatil'?a.dataset.t==='Portátil':a.dataset.m===filtro))})}
+[].forEach.call(D.querySelectorAll('.filtros button'),function(b){b.addEventListener('click',function(){filtro=b.dataset.f;[].forEach.call(D.querySelectorAll('.filtros button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});aplicarFiltro()})});
+/* calculadora: guía referencial por m² */
+var r=D.getElementById('m2'),mv=D.getElementById('m2v'),bv=D.getElementById('btuv'),bt=D.getElementById('btutxt');
+function calc(){var m=+r.value,b,t;mv.textContent=m;
+  if(m<=15){b=9000;t='Ideal para dormitorios y oficinas pequeñas.'}else if(m<=25){b=12000;t='Ideal para dormitorios grandes o livings pequeños.'}else if(m<=35){b=18000;t='Ideal para livings y espacios medianos.'}else{b=24000;t='Ideal para livings grandes o espacios abiertos.'}
+  bv.textContent=fmtBtu(b);bt.textContent=t;sugerido=b;[].forEach.call(G.children,function(a){a._elegir(b)})}
+r.addEventListener('input',calc);calc();
+/* termos */
+var T=[[30,109990],[50,114990],[80,139990],[100,164990],[120,184990],[150,245990]],tb=D.getElementById('termosT');
+T.forEach(function(x){var tr=D.createElement('tr');tr.innerHTML='<td>'+x[0]+' litros</td><td>'+pesos(x[1])+'</td><td><a target="_blank" rel="noopener" href="'+wa('quiero cotizar el termo eléctrico Midea de '+x[0]+' litros ('+pesos(x[1])+').')+'">Cotizar <span>→</span></a></td>';tb.appendChild(tr)});
+D.getElementById('y').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
