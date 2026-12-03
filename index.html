@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AIRA Soluciones · Aires acondicionados y termos eléctricos con despacho en la RM</title>
-<meta name="description" content="Aires acondicionados Midea, Samsung, TCL, Hisense, Daikin, Clark y Airsys, termos eléctricos Midea desde $109.990 y calefont. Entrega inmediata, despacho en toda la Región Metropolitana, factura e instalación certificada opcional.">
+<title>AIRA Soluciones · Aires acondicionados y termos eléctricos con despacho a todo Chile</title>
+<meta name="description" content="Aires acondicionados Midea, Samsung, TCL, Hisense, Daikin, Clark y Airsys, termos eléctricos Midea desde $109.990 y calefont. Entrega inmediata, despacho a todo Chile, factura e instalación certificada opcional.">
 <link rel="canonical" href="https://airasoluciones.cl/">
 <meta name="theme-color" content="#0a2a5e">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -112,6 +112,10 @@ p{margin:0}
 .prod:hover{box-shadow:var(--sombra);transform:translateY(-3px)}
 .prod-img{position:relative;background:linear-gradient(160deg,var(--hielo),#fff);aspect-ratio:16/8;display:grid;place-items:center;border-bottom:1px solid var(--linea)}
 .prod-img svg{width:62%;height:auto;max-height:80%}
+.prod-img.con-foto{background:#fff}
+.prod-img.con-foto{overflow:hidden}
+.prod-img img{position:absolute;left:10%;top:40px;width:80%;height:calc(100% - 52px);object-fit:contain;transition:transform .35s}
+.prod:hover .prod-img img{transform:scale(1.03)}
 .prod-img .marca-p{position:absolute;left:14px;top:12px;font-family:var(--t);font-weight:800;font-size:.8rem;letter-spacing:.08em;color:var(--azul);background:#fff;border:1px solid var(--linea);border-radius:8px;padding:4px 10px}
 .prod-img .tipo{position:absolute;right:14px;top:12px;font-size:.76rem;font-weight:600;color:var(--suave);background:#fff;border:1px solid var(--linea);border-radius:999px;padding:4px 10px}
 .prod-cuerpo{padding:18px;display:flex;flex-direction:column;gap:12px;flex:1}
@@ -177,6 +181,9 @@ p{margin:0}
 /* cierre + pie */
 .cierre{background:linear-gradient(135deg,var(--azul),#174591);color:#fff;border-radius:24px;padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
 .cierre p{color:#d3e1fb;margin-top:10px;max-width:52ch}
+.cierre-acc{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.cierre .cierre-tel{margin-top:0;font-size:.95rem}
+.cierre-tel a{color:#fff;font-weight:600;white-space:nowrap}
 .pie{background:#0a2a5e;color:#b9cdf3;padding-block:48px calc(100px + env(safe-area-inset-bottom,0px));font-size:.92rem;margin-top:clamp(64px,8vw,96px)}
 .pie-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
 .pie-grid>*{min-width:0}
@@ -224,7 +231,7 @@ p{margin:0}
   <div class="envol">
     <a class="marca" href="#inicio" aria-label="AIRA Soluciones, inicio"><img src="assets/logo-simbolo.png" width="327" height="176" alt=""><span><b>AIRA Soluciones</b><small>Tu hogar, nuestra solución</small></span></a>
     <nav class="nav" aria-label="Secciones"><a href="#catalogo">Catálogo</a><a href="#termos">Termos</a><a href="#servicios">Instalación</a><a href="#preguntas">Preguntas</a></nav>
-    <a class="bt bt-azul" data-wa="Quiero cotizar un equipo." href="https://wa.me/56983403361">Cotizar</a>
+    <a class="bt bt-azul" data-wa="Quiero cotizar un equipo." href="https://wa.me/56965311007">Cotizar</a>
   </div>
 </header>
 
@@ -233,15 +240,15 @@ p{margin:0}
   <div class="envol portada-grid">
     <div>
       <span class="eti" style="color:var(--oro)">Climatización todo el año</span>
-      <h1 style="margin-top:14px">Aires acondicionados y termos eléctricos <span>con despacho en la RM</span></h1>
+      <h1 style="margin-top:14px">Aires acondicionados y termos eléctricos <span>con despacho a todo Chile</span></h1>
       <p class="lead">Equipos nuevos de las mejores marcas, con factura y la opción de instalación certificada. Le ayudamos a elegir el equipo ideal para su espacio.</p>
       <div class="ctas">
         <a class="bt bt-oro" href="#catalogo">Ver catálogo y precios</a>
-        <a class="bt bt-vidrio" data-wa="Quiero cotizar un aire acondicionado." href="https://wa.me/56983403361"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.4z"/></svg>Cotizar por WhatsApp</a>
+        <a class="bt bt-vidrio" data-wa="Quiero cotizar un aire acondicionado." href="https://wa.me/56965311007"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.4z"/></svg>Cotizar por WhatsApp</a>
       </div>
       <div class="hechos">
         <div><b>Entrega inmediata</b><span>Equipos nuevos en stock</span></div>
-        <div><b>Despacho RM</b><span>Y alrededores</span></div>
+        <div><b>Despacho a todo Chile</b><span>A regiones, se cotiza</span></div>
         <div><b>Desde $197.308</b><span>Aire portátil 9.000 BTU</span></div>
       </div>
     </div>
@@ -274,13 +281,13 @@ p{margin:0}
       <button type="button" data-f="portatil" aria-pressed="false">Portátiles</button>
     </div>
     <div class="grilla" id="grilla"></div>
-    <div class="leyenda"><span><b style="color:var(--oro)">★</b> Capacidad recomendada para sus m²</span><span>Precios de venta con IVA, actualizados en diciembre de 2026 y sujetos a stock. Confírmelos al cotizar.</span></div>
+    <div class="leyenda"><span><b style="color:var(--oro)">★</b> Capacidad recomendada para sus m²</span><span>Precios de venta con IVA, actualizados en diciembre de 2026 y sujetos a stock. Confírmelos al cotizar. Fotos referenciales.</span></div>
   </div>
 </section>
 
 <section class="sec blanco" id="termos">
   <div class="envol">
-    <div class="cab-sec"><div><span class="eti">Termos eléctricos Midea</span><h2>Agua caliente desde $109.990</h2><p>Capacidades de 30 a 150 litros, con entrega inmediata y despacho en toda la Región Metropolitana.</p></div></div>
+    <div class="cab-sec"><div><span class="eti">Termos eléctricos Midea</span><h2>Agua caliente desde $109.990</h2><p>Capacidades de 30 a 150 litros, con entrega inmediata y despacho a todo Chile.</p></div></div>
     <div class="termos">
       <div class="termo-lado">
         <div class="foto"><img src="assets/despacho-termo.jpg" width="580" height="726" alt="Caja de termo eléctrico Midea Lume de 50 litros lista para despacho" loading="lazy"></div>
@@ -292,7 +299,7 @@ p{margin:0}
 
 <section class="sec" id="servicios">
   <div class="envol">
-    <div class="cab-sec"><div><span class="eti">Servicios</span><h2>Compre solo el equipo o agréguele la instalación</h2></div><a class="bt bt-azul" data-wa="Quiero cotizar la instalación de un equipo." href="https://wa.me/56983403361">Cotizar instalación</a></div>
+    <div class="cab-sec"><div><span class="eti">Servicios</span><h2>Compre solo el equipo o agréguele la instalación</h2></div><a class="bt bt-azul" data-wa="Quiero cotizar la instalación de un equipo." href="https://wa.me/56965311007">Cotizar instalación</a></div>
     <div class="servs">
       <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Instalación certificada</h3><p>Opcional. Instalación básica de aires desde $110.000, con materiales y soporte de muro incluidos.</p></div>
       <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Garantía de funcionamiento</h3><p>Equipos de calidad y respuesta rápida.</p></div>
@@ -312,7 +319,7 @@ p{margin:0}
     <div class="pasos" style="margin-top:28px">
       <div class="paso"><div><h3>Elija su equipo</h3><p>Use la calculadora o díganos los metros de su espacio.</p></div></div>
       <div class="paso"><div><h3>Cotice por WhatsApp</h3><p>Le confirmamos stock, precio y si quiere instalación.</p></div></div>
-      <div class="paso"><div><h3>Lo recibe en su casa</h3><p>Despacho en toda la Región Metropolitana y alrededores.</p></div></div>
+      <div class="paso"><div><h3>Lo recibe en su casa</h3><p>Despacho en toda la Región Metropolitana y también a regiones, con envío a cotizar.</p></div></div>
     </div>
   </div>
 </section>
@@ -321,7 +328,7 @@ p{margin:0}
   <div class="envol faq-grid">
     <div><span class="eti">Preguntas frecuentes</span><h2 style="margin-top:12px">Lo que más nos preguntan</h2><p style="color:var(--suave);margin-top:12px">¿Tiene otra duda? Escríbanos y le respondemos por WhatsApp.</p></div>
     <div class="faq">
-      <details><summary>¿Hacen despacho a domicilio?</summary><p>Sí, en toda la Región Metropolitana y alrededores. Escríbanos su comuna y le cotizamos el despacho.</p></details>
+      <details><summary>¿Hacen despacho a domicilio?</summary><p>Sí, a todo Chile: en la Región Metropolitana y también a regiones. Escríbanos su comuna y le cotizamos el despacho.</p></details>
       <details><summary>¿Los equipos son nuevos?</summary><p>Sí, todos los equipos son nuevos y están disponibles para entrega inmediata.</p></details>
       <details><summary>¿Entregan factura?</summary><p>Sí, hacemos factura.</p></details>
       <details><summary>¿Instalan el equipo?</summary><p>La instalación es opcional: puede comprar solo el equipo o agregarle instalación certificada. La instalación básica de aires incluye materiales y soporte de muro: $110.000 (9.000 BTU), $125.000 (12.000 BTU), $150.000 (18.000 BTU) y $170.000 (24.000 BTU).</p></details>
@@ -333,33 +340,34 @@ p{margin:0}
 <section class="envol">
   <div class="cierre">
     <div><h2>¿No sabe qué equipo elegir?</h2><p>Escríbanos la marca o la capacidad que busca y le ayudamos a elegir el equipo ideal para su espacio y presupuesto.</p></div>
-    <a class="bt bt-oro" data-wa="No sé qué equipo elegir, ¿me pueden ayudar?" href="https://wa.me/56983403361">Escribir por WhatsApp</a>
+    <div class="cierre-acc"><a class="bt bt-oro" data-wa="No sé qué equipo elegir, ¿me pueden ayudar?" href="https://wa.me/56965311007">Escribir por WhatsApp</a>
+    <p class="cierre-tel">O llámenos: <a href="tel:+56948570103">+56 9 4857 0103</a> · <a href="tel:+56983403361">+56 9 8340 3361</a></p></div>
   </div>
 </section>
 </main>
 
 <footer class="pie">
   <div class="envol pie-grid">
-    <div><div class="marca"><img class="logo-pie" src="assets/logo-blanco.png" width="420" height="340" alt="AIRA Soluciones"></div>Aires acondicionados, termos eléctricos y calefont con despacho en la Región Metropolitana.</div>
+    <div><div class="marca"><img class="logo-pie" src="assets/logo-blanco.png" width="420" height="340" alt="AIRA Soluciones"></div>Aires acondicionados, termos eléctricos y calefont con despacho a todo Chile.</div>
     <div><b>Productos</b><a href="#catalogo">Aires acondicionados</a><br><a href="#termos">Termos eléctricos</a><br><a href="#servicios">Instalación</a></div>
-    <div><b>Contacto</b><a data-wa="Quiero cotizar un equipo." href="https://wa.me/56983403361">WhatsApp +56 9 8340 3361</a><br><a href="https://www.instagram.com/airasoluciones/" target="_blank" rel="noopener">Instagram @airasoluciones</a></div>
-    <div><b>Despachos</b>Región Metropolitana y alrededores</div>
+    <div><b>Contacto</b><a data-wa="Quiero cotizar un equipo." href="https://wa.me/56965311007">WhatsApp +56 9 6531 1007</a><br><a href="tel:+56948570103">Teléfono +56 9 4857 0103</a><br><a href="tel:+56983403361">Teléfono +56 9 8340 3361</a><br><a href="https://www.instagram.com/airasoluciones/" target="_blank" rel="noopener">Instagram @airasoluciones</a></div>
+    <div><b>Despachos</b>A todo Chile: Región Metropolitana y regiones (envío a cotizar)</div>
     <div class="pie-legal">© <span id="y">2026</span> AIRA Soluciones · Tu hogar, nuestra solución</div>
   </div>
 </footer>
 
-<a class="fab" data-wa="Quiero cotizar un equipo." href="https://wa.me/56983403361"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.4z"/><path d="M9 8.6c.2 2.9 2.6 5.4 5.6 5.8l1-1.1 1.9.8-.4 1.8c-4.6.4-8.8-3.6-8.5-8.3l1.8-.4.8 1.9z"/></svg><span>Cotizar por WhatsApp</span></a>
+<a class="fab" data-wa="Quiero cotizar un equipo." href="https://wa.me/56965311007"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.4z"/><path d="M9 8.6c.2 2.9 2.6 5.4 5.6 5.8l1-1.1 1.9.8-.4 1.8c-4.6.4-8.8-3.6-8.5-8.3l1.8-.4.8 1.9z"/></svg><span>Cotizar por WhatsApp</span></a>
 
 <aside class="aviso" id="aviso" role="dialog" aria-labelledby="aviso-t" hidden>
   <div class="aviso-top">
     <div class="copo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5"/></svg></div>
-    <div><b id="aviso-t">¿Le ayudamos a elegir su aire?</b><small>Entrega inmediata · Despacho RM</small></div>
+    <div><b id="aviso-t">¿Le ayudamos a elegir su aire?</b><small>Entrega inmediata · Despacho a todo Chile</small></div>
     <button class="aviso-x" type="button" id="aviso-x" aria-label="Cerrar aviso">×</button>
   </div>
   <div class="aviso-cuerpo">
     <p>Díganos los metros de la habitación y su comuna, y le recomendamos el equipo y le cotizamos el despacho.</p>
     <div class="aviso-acc">
-      <a class="bt bt-oro" id="aviso-si" data-wa="Quiero que me ayuden a elegir un aire acondicionado. La habitación tiene ___ m² y estoy en la comuna de ___." href="https://wa.me/56983403361">Cotizar ahora</a>
+      <a class="bt bt-oro" id="aviso-si" data-wa="Quiero que me ayuden a elegir un aire acondicionado. La habitación tiene ___ m² y estoy en la comuna de ___." href="https://wa.me/56965311007">Cotizar ahora</a>
       <button class="bt bt-linea" type="button" id="aviso-no">Ahora no</button>
     </div>
   </div>
@@ -367,7 +375,7 @@ p{margin:0}
 
 <script>
 (function(){
-var D=document,W=window,WA='56983403361',BASE='Hola, vi su página web y ';
+var D=document,W=window,WA='56965311007',BASE='Hola, vi su página web y ';
 function wa(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(BASE+t)}
 function lc(t){return t.charAt(0).toLowerCase()+t.slice(1)}
 function pesos(n){return '$'+n.toLocaleString('es-CL')}
@@ -375,26 +383,27 @@ function fmt(b){return b.toLocaleString('es-CL')}
 [].forEach.call(D.querySelectorAll('a[data-wa]'),function(a){a.href=wa(lc(a.getAttribute('data-wa')));a.target='_blank';a.rel='noopener'});
 /* catálogo de AIRA, precios actualizados diciembre 2026 (PDF enviado por Jeniret el 02-12) */
 var C=[
- {m:'Midea',l:'Comfee',t:'Split',p:{9000:315106,12000:346046,18000:470393,24000:598326}},
- {m:'Midea',l:'Ecomaster',t:'Split',p:{9000:315118,12000:353198,18000:466248,24000:575728}},
- {m:'Midea',l:'Airvolution',t:'Split',p:{9000:304408,12000:330588,18000:456728}},
- {m:'Samsung',l:'Essential',t:'Split',p:{12000:331778,18000:447208}},
- {m:'Samsung',l:'WindFree',t:'Split',p:{9000:488870,12000:510278,18000:610238,24000:728048}},
- {m:'Samsung',l:'WindFree Black',t:'Split',p:{12000:650591,18000:749361,24000:885021}},
- {m:'TCL',l:'BreezeIN',t:'Split',p:{12000:336538,18000:426978,24000:541218}},
- {m:'TCL',l:'FreshIN',t:'Split',p:{12000:421028}},
- {m:'Hisense',l:'Hi Vida',t:'Split',p:{9000:297268,12000:323448,18000:442448,22000:539469,36000:813331}},
- {m:'Daikin',l:'Split',t:'Split',p:{9000:339938,12000:351781,18000:508780,24000:625611}},
- {m:'Clark',l:'Split',t:'Split',p:{9000:291485,12000:309811,18000:436427,24000:520881,36000:862923}},
- {m:'Airsys',l:'Split',t:'Split',p:{9000:267590,12000:279429,18000:469811},n:{18000:'color negro'}},
- {m:'Midea',l:'Portátil',t:'Portátil',p:{9000:197308},n:{9000:'solo frío'}},
- {m:'Hisense',l:'Portátil',t:'Portátil',p:{12000:301921}}
+ {m:'Midea',l:'Comfee',f:'midea-comfee',t:'Split',p:{9000:315106,12000:346046,18000:470393,24000:598326}},
+ {m:'Midea',l:'Ecomaster',f:'midea-ecomaster',t:'Split',p:{9000:315118,12000:353198,18000:466248,24000:575728}},
+ {m:'Midea',l:'Airvolution',f:'midea-airvolution',t:'Split',p:{9000:304408,12000:330588,18000:456728}},
+ {m:'Samsung',l:'Essential',f:'samsung-essential',t:'Split',p:{12000:331778,18000:447208}},
+ {m:'Samsung',l:'WindFree',f:'samsung-windfree',t:'Split',p:{9000:488870,12000:510278,18000:610238,24000:728048}},
+ {m:'Samsung',l:'WindFree Black',f:'samsung-windfree-black',t:'Split',p:{12000:650591,18000:749361,24000:885021}},
+ {m:'TCL',l:'BreezeIN',f:'tcl-breezein',t:'Split',p:{12000:336538,18000:426978,24000:541218}},
+ {m:'TCL',l:'FreshIN',f:'tcl-freshin',t:'Split',p:{12000:421028}},
+ {m:'Hisense',l:'Hi Vida',f:'hisense-hivida',t:'Split',p:{9000:297268,12000:323448,18000:442448,22000:539469,36000:813331}},
+ {m:'Daikin',l:'Split',f:'daikin-split',t:'Split',p:{9000:339938,12000:351781,18000:508780,24000:625611}},
+ {m:'Clark',l:'Split',f:'clark-split',t:'Split',p:{9000:291485,12000:309811,18000:436427,24000:520881,36000:862923}},
+ {m:'Airsys',l:'Split',f:'airsys-split',t:'Split',p:{9000:267590,12000:279429,18000:469811},n:{18000:'color negro'}},
+ {m:'Midea',l:'Portátil',f:'midea-portatil',t:'Portátil',p:{9000:197308},n:{9000:'solo frío'}},
+ {m:'Hisense',l:'Portátil',f:'hisense-portatil',t:'Portátil',p:{12000:301921}}
 ];
 var G=D.getElementById('grilla'),sugerido=12000,filtro='todas';
 C.forEach(function(e){
   var ks=Object.keys(e.p).map(Number).sort(function(a,b){return a-b});
   var art=D.createElement('article');art.className='prod';art.dataset.m=e.m;art.dataset.t=e.t;
-  art.innerHTML='<div class="prod-img"><span class="marca-p">'+e.m.toUpperCase()+'</span><span class="tipo">'+e.t+'</span><svg aria-hidden="true"><use href="#'+(e.t==='Portátil'?'portatil':'split')+'"/></svg></div>'+
+  var foto=e.f?'<img src="assets/equipos/'+e.f+'.webp" width="600" height="300" alt="Aire acondicionado '+e.m+' '+e.l+'" loading="lazy" decoding="async">':'<svg aria-hidden="true"><use href="#'+(e.t==='Portátil'?'portatil':'split')+'"/></svg>';
+  art.innerHTML='<div class="prod-img'+(e.f?' con-foto':'')+'"><span class="marca-p">'+e.m.toUpperCase()+'</span><span class="tipo">'+e.t+'</span>'+foto+'</div>'+
    '<div class="prod-cuerpo"><h3>'+e.m+' '+e.l+'</h3><div class="btus" role="group" aria-label="Capacidad">'+ks.map(function(k){return '<button type="button" data-b="'+k+'" aria-pressed="false">'+fmt(k)+' BTU</button>'}).join('')+'</div>'+
    '<div class="precio"><b></b><small></small></div><a class="bt bt-oro" href="#" target="_blank" rel="noopener">Cotizar este equipo</a></div>';
   G.appendChild(art);
