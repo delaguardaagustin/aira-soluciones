@@ -435,7 +435,7 @@ C.forEach(function(e){
 /* calculadora referencial por m² */
 var r=D.getElementById('m2'),mv=D.getElementById('m2v'),bv=D.getElementById('btuv'),bt=D.getElementById('btutxt');
 function calc(){var m=+r.value,b,t;mv.textContent=m+' m²';
-  if(m<=15){b=9000;t='Dormitorios y oficinas pequeñas'}else if(m<=25){b=12000;t='Dormitorios grandes o livings pequeños'}else if(m<=35){b=18000;t='Livings y espacios medianos'}else{b=24000;t='Livings grandes o espacios abiertos'}
+  if(m<=15){b=9000;t='Dormitorios y oficinas pequeñas'}else if(m<=25){b=12000;t='Dormitorios grandes o livings pequeños'}else if(m<=35){b=18000;t='Livings y espacios medianos'}else if(m<45){b=24000;t='Livings grandes'}else{b=36000;t='Espacios grandes o abiertos'}
   bv.textContent=fmt(b)+' BTU';bt.textContent=t;sugerido=b;[].forEach.call(G.children,function(a){a._elegir(b)})}
 r.addEventListener('input',calc);calc();
 /* termos */
