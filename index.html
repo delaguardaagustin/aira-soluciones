@@ -136,6 +136,8 @@ p{margin:0}
 .termo-lado{display:grid;gap:14px}
 .termo-lado .foto{border-radius:18px;overflow:hidden;height:100%;min-height:260px;background:var(--hielo)}
 .termo-lado .foto img{width:100%;height:100%;object-fit:cover}
+.termo-lado .foto-producto{background:#fff;border:1px solid var(--linea)}
+.termo-lado .foto-producto img{object-fit:contain;padding:24px}
 .tcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .tc{background:var(--fondo);border:1px solid var(--linea);border-radius:14px;padding:18px;display:grid;gap:6px;text-decoration:none;transition:border-color .2s,transform .2s,background-color .2s}
 .tc:hover{border-color:var(--real);background:#fff;transform:translateY(-2px)}
@@ -154,7 +156,7 @@ p{margin:0}
 @media (max-width:540px){.servs{grid-template-columns:1fr}}
 
 /* despachos */
-.galeria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:760px}
+.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .galeria figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:var(--linea)}
 .galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .galeria figure:hover img{transform:scale(1.03)}
@@ -290,7 +292,7 @@ p{margin:0}
     <div class="cab-sec"><div><span class="eti">Termos eléctricos Midea</span><h2>Agua caliente desde $109.990</h2><p>Capacidades de 30 a 150 litros, con entrega inmediata y despacho a todo Chile.</p></div></div>
     <div class="termos">
       <div class="termo-lado">
-        <div class="foto"><img src="assets/despacho-termo.jpg" width="580" height="726" alt="Caja de termo eléctrico Midea Lume de 50 litros lista para despacho" loading="lazy"></div>
+        <div class="foto foto-producto"><img src="assets/termo-midea.webp" width="440" height="800" alt="Termo eléctrico Midea" loading="lazy"></div>
       </div>
       <div class="tcards" id="tcards"></div>
     </div>
@@ -302,7 +304,7 @@ p{margin:0}
     <div class="cab-sec"><div><span class="eti">Servicios</span><h2>Compre solo el equipo o agréguele la instalación</h2></div><a class="bt bt-azul" data-wa="Quiero cotizar la instalación de un equipo." href="https://wa.me/56965311007">Cotizar instalación</a></div>
     <div class="servs">
       <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Instalación certificada</h3><p>Opcional. Instalación básica de aires desde $110.000, con materiales y soporte de muro incluidos.</p></div>
-      <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Garantía de funcionamiento</h3><p>Equipos de calidad y respuesta rápida.</p></div>
+      <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>1 año de garantía</h3><p>En los equipos y en la instalación que hacemos.</p></div>
       <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div><h3>Mantención profesional</h3><p>Para que su equipo rinda bien año tras año.</p></div>
       <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></div><h3>Factura y tarjetas</h3><p>Hacemos factura. Aceptamos Visa y Mastercard.</p></div>
     </div>
@@ -315,6 +317,10 @@ p{margin:0}
     <div class="galeria">
       <figure><img src="assets/despacho-midea.jpg" width="564" height="726" alt="Cajas de aire acondicionado Midea Ecomaster de 12.000 BTU listas para despacho" loading="lazy"></figure>
       <figure><img src="assets/despacho-tcl.jpg" width="544" height="726" alt="Caja de aire acondicionado TCL BreezeIN de 12.000 BTU con WiFi" loading="lazy"></figure>
+      <figure><img src="assets/despacho-hisense.webp" width="640" height="800" alt="Cajas de aire acondicionado Hisense de 9.000 BTU, unidad interior y exterior, listas para despacho" loading="lazy"></figure>
+      <figure><img src="assets/despacho-samsung.webp" width="640" height="800" alt="Cajas de aire acondicionado Samsung WindFree Pro Black listas para despacho" loading="lazy"></figure>
+      <figure><img src="assets/despacho-clark.webp" width="640" height="800" alt="Cajas de aire acondicionado Clark inverter listas para despacho" loading="lazy"></figure>
+      <figure><img src="assets/despacho-tcl-2.webp" width="640" height="800" alt="Cajas de aire acondicionado TCL inverter, unidad interior y exterior, listas para despacho" loading="lazy"></figure>
     </div>
     <div class="pasos" style="margin-top:28px">
       <div class="paso"><div><h3>Elija su equipo</h3><p>Use la calculadora o díganos los metros de su espacio.</p></div></div>
@@ -328,9 +334,9 @@ p{margin:0}
   <div class="envol faq-grid">
     <div><span class="eti">Preguntas frecuentes</span><h2 style="margin-top:12px">Lo que más nos preguntan</h2><p style="color:var(--suave);margin-top:12px">¿Tiene otra duda? Escríbanos y le respondemos por WhatsApp.</p></div>
     <div class="faq">
-      <details><summary>¿Hacen despacho a domicilio?</summary><p>Sí, a todo Chile: en la Región Metropolitana y también a regiones. Escríbanos su comuna y le cotizamos el despacho.</p></details>
+      <details><summary>¿Hacen despacho a domicilio?</summary><p>Sí, a todo Chile. En la Región Metropolitana el despacho cuesta $9.990. A regiones enviamos de Arica a Punta Arenas con Starken, Pullman Cargo o Blue Express: escríbanos su comuna y le cotizamos el envío.</p></details>
       <details><summary>¿Los equipos son nuevos?</summary><p>Sí, todos los equipos son nuevos y están disponibles para entrega inmediata.</p></details>
-      <details><summary>¿Entregan factura?</summary><p>Sí, hacemos factura.</p></details>
+      <details><summary>¿Entregan factura?</summary><p>Sí. El pago es contra entrega y después le emitimos la factura.</p></details>
       <details><summary>¿Instalan el equipo?</summary><p>La instalación es opcional: puede comprar solo el equipo o agregarle instalación certificada. La instalación básica de aires incluye materiales y soporte de muro: $110.000 (9.000 BTU), $125.000 (12.000 BTU), $150.000 (18.000 BTU) y $170.000 (24.000 BTU).</p></details>
       <details><summary>¿Cómo puedo pagar?</summary><p>Aceptamos tarjetas Visa y Mastercard. Le confirmamos las formas de pago al cotizar.</p></details>
     </div>
@@ -352,7 +358,7 @@ p{margin:0}
     <div><b>Productos</b><a href="#catalogo">Aires acondicionados</a><br><a href="#termos">Termos eléctricos</a><br><a href="#servicios">Instalación</a></div>
     <div><b>Contacto</b><a data-wa="Quiero cotizar un equipo." href="https://wa.me/56965311007">WhatsApp +56 9 6531 1007</a><br><a href="tel:+56948570103">Teléfono +56 9 4857 0103</a><br><a href="tel:+56983403361">Teléfono +56 9 8340 3361</a><br><a href="https://www.instagram.com/airasoluciones/" target="_blank" rel="noopener">Instagram @airasoluciones</a></div>
     <div><b>Despachos</b>A todo Chile: Región Metropolitana y regiones (envío a cotizar)</div>
-    <div class="pie-legal">© <span id="y">2026</span> AIRA Soluciones · Tu hogar, nuestra solución</div>
+    <div class="pie-legal">© <span id="y">2026</span> AIRA Soluciones SpA · RUT 78.334.566-8 · <a href="privacidad.html">Política de privacidad</a> · <a href="terminos.html">Términos y condiciones</a></div>
   </div>
 </footer>
 
@@ -388,7 +394,7 @@ var C=[
  {m:'Midea',l:'Airvolution',f:'midea-airvolution',t:'Split',p:{9000:304408,12000:330588,18000:456728}},
  {m:'Samsung',l:'Essential',f:'samsung-essential',t:'Split',p:{12000:331778,18000:447208}},
  {m:'Samsung',l:'WindFree',f:'samsung-windfree',t:'Split',p:{9000:488870,12000:510278,18000:610238,24000:728048}},
- {m:'Samsung',l:'WindFree Black',f:'samsung-windfree-black',t:'Split',p:{12000:650591,18000:749361,24000:885021}},
+ {m:'Samsung',l:'WindFree Pro Black',f:'samsung-windfree-black',t:'Split',p:{12000:650591,18000:749361,24000:885021}},
  {m:'TCL',l:'BreezeIN',f:'tcl-breezein',t:'Split',p:{12000:336538,18000:426978,24000:541218}},
  {m:'TCL',l:'FreshIN',f:'tcl-freshin',t:'Split',p:{12000:421028}},
  {m:'Hisense',l:'Hi Vida',f:'hisense-hivida',t:'Split',p:{9000:297268,12000:323448,18000:442448,22000:539469,36000:813331}},
